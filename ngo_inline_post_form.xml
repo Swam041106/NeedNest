@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- ITEM NAME -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="5dp"
+        android:text="What do you need?"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etInlineItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="e.g. Rice, Meals, Clothes"
+        android:inputType="textCapSentences"
+        android:singleLine="true"
+        android:textColor="#193D30"
+        android:textColorHint="#84968A"
+        android:textSize="13sp"
+        android:padding="10dp"
+        android:backgroundTint="#98B6A1"/>
+
+    <!-- CATEGORY -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Category"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <Spinner
+        android:id="@+id/spinnerInlineCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="#98B6A1"
+        android:background="#EFF5F1"
+        android:padding="8dp"/>
+
+    <!-- QUANTITY -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Quantity"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etInlineQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="e.g. 25"
+        android:inputType="numberDecimal"
+        android:textColor="#193D30"
+        android:textColorHint="#84968A"
+        android:textSize="13sp"
+        android:padding="10dp"
+        android:backgroundTint="#98B6A1"/>
+
+    <!-- UNIT -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Unit"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <Spinner
+        android:id="@+id/spinnerInlineUnit"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#EFF5F1"
+        android:padding="8dp"/>
+
+    <!-- PRIORITY -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Priority"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <Spinner
+        android:id="@+id/spinnerInlinePriority"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#EFF5F1"
+        android:padding="8dp"/>
+
+    <!-- NEED BY DATE -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Need by (optional)"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvInlineNeedBy"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:background="#EFF5F1"
+        android:padding="12dp"
+        android:text="Select date"
+        android:textColor="#597468"
+        android:textSize="13sp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- ADDITIONAL DETAILS -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="5dp"
+        android:text="Additional details (optional)"
+        android:textColor="#193D30"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etInlineDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="90dp"
+        android:gravity="top|start"
+        android:hint="Add specific information..."
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:maxLines="5"
+        android:textColor="#193D30"
+        android:textColorHint="#84968A"
+        android:textSize="13sp"
+        android:padding="10dp"
+        android:backgroundTint="#98B6A1"/>
+
+    <!-- SAVE DRAFT -->
+
+    <Button
+        android:id="@+id/btnInlineDraft"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="Save Draft"
+        android:textAllCaps="false"
+        android:textSize="13sp"
+        android:textColor="#124833"
+        android:backgroundTint="#DCEDE3"/>
+
+    <!-- POST REQUIREMENT -->
+
+    <Button
+        android:id="@+id/btnInlinePost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Post Requirement"
+        android:textAllCaps="false"
+        android:textSize="13sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#175942"/>
+
+    <!-- DRAFT INFORMATION -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Drafts are saved on this device only."
+        android:textColor="#69796F"
+        android:textSize="11sp"/>
+
+</LinearLayout>

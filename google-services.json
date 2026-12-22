@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "859960086331",
+    "project_id": "neednest-d254b",
+    "storage_bucket": "neednest-d254b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859960086331:android:616173b258efb2c864f11e",
+        "android_client_info": {
+          "package_name": "com.example.neednest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQHzRsG2xJb-b1YpROpWg4SQUDi--kbMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
